@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Env
+.env
+.env.*
+
+# SQLite / local runtime
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+
+# iOS / Swift
+DerivedData/
+.build/
+xcuserdata/
+*.xcworkspace/
+*.xcodeproj/project.xcworkspace/
+*.xcscmblueprint
+*.ipa
+
+# Logs
+*.log
+
+.idea/
+ios-app/.cache/
