@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    {
+      "id": "counting_10",
+      "label": "Count Objects to 10",
+      "prerequisites": [],
+      "difficulty_band": [1, 2],
+      "activities": ["ten_frame_fill", "bubble_count"],
+      "hints": [
+        "Touch each object once as you count.",
+        "Say each number out loud."
+      ],
+      "misconceptions": [
+        "Double-counting the same object",
+        "Skipping numbers in sequence"
+      ]
+    },
+    {
+      "id": "number_line_20",
+      "label": "Navigate Number Line to 20",
+      "prerequisites": ["counting_10"],
+      "difficulty_band": [1, 3],
+      "activities": ["number_line_jump", "rocket_line_race"],
+      "hints": [
+        "Each hop moves one number unless instructed.",
+        "Start on the given number before hopping."
+      ],
+      "misconceptions": [
+        "Moving in the wrong direction",
+        "Counting hops instead of landing value"
+      ]
+    },
+    {
+      "id": "base10_intro",
+      "label": "Use Tens and Ones",
+      "prerequisites": ["counting_10"],
+      "difficulty_band": [1, 3],
+      "activities": ["base10_build", "treasure_blocks"],
+      "hints": [
+        "One ten rod equals ten ones.",
+        "Build tens first, then ones."
+      ],
+      "misconceptions": [
+        "Treating tens as ones",
+        "Using too many ones for whole tens"
+      ]
+    },
+    {
+      "id": "array_groups",
+      "label": "Build Equal Arrays",
+      "prerequisites": ["counting_10", "number_line_20"],
+      "difficulty_band": [1, 3],
+      "activities": ["array_builder", "garden_rows"],
+      "hints": [
+        "Rows run left to right.",
+        "Each row should have the same number of items."
+      ],
+      "misconceptions": [
+        "Unequal row lengths",
+        "Confusing rows and columns"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "version": "2.0.0",
+  "naming_convention": "lower_snake_case",
+  "image_rules": {
+    "min_width": 32,
+    "max_width": 1024,
+    "min_height": 32,
+    "max_height": 1024
+  },
+  "lottie_rules": {
+    "max_width": 1024,
+    "max_height": 1024,
+    "max_duration_frames": 300
+  },
+  "sfx_rules": {
+    "allowed_extensions": [".wav"],
+    "max_duration_seconds": 1.5,
+    "max_sample_rate": 48000
+  },
+  "assets": [
+    {
+      "id": "avatar_badge_space",
+      "type": "sprite",
+      "path": "assets/raw/sprites/avatar_badge_space.png",
+      "theme": "space"
+    },
+    {
+      "id": "avatar_badge_animals",
+      "type": "sprite",
+      "path": "assets/raw/sprites/avatar_badge_animals.png",
+      "theme": "animals"
+    },
+    {
+      "id": "avatar_badge_nature",
+      "type": "sprite",
+      "path": "assets/raw/sprites/avatar_badge_nature.png",
+      "theme": "nature"
+    },
+    {
+      "id": "avatar_badge_ocean",
+      "type": "sprite",
+      "path": "assets/raw/sprites/avatar_badge_ocean.png",
+      "theme": "ocean"
+    },
+    {
+      "id": "celebration_burst",
+      "type": "lottie",
+      "path": "assets/raw/lottie/celebration_burst.json",
+      "theme": "space"
+    },
+    {
+      "id": "progress_glow",
+      "type": "lottie",
+      "path": "assets/raw/lottie/progress_glow.json",
+      "theme": "nature"
+    },
+    {
+      "id": "sfx_success",
+      "type": "sfx",
+      "path": "assets/raw/sfx/sfx_success.wav",
+      "theme": "global"
+    },
+    {
+      "id": "sfx_retry",
+      "type": "sfx",
+      "path": "assets/raw/sfx/sfx_retry.wav",
+      "theme": "global"
+    },
+    {
+      "id": "sfx_unlock",
+      "type": "sfx",
+      "path": "assets/raw/sfx/sfx_unlock.wav",
+      "theme": "global"
+    }
+  ],
+  "theme_packs": ["space", "animals", "nature", "ocean"]
+}

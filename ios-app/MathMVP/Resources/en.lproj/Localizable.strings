@@ -1,0 +1,16 @@
+"profiles.title" = "Profiles";
+"profiles.add" = "Add Profile";
+"profiles.create" = "Create Profile";
+"parent.gate.title" = "Parent PIN Required";
+"parent.gate.unlock" = "Unlock";
+"parent.gate.cancel" = "Cancel";
+"config.title" = "Parent Config";
+"config.save" = "Save";
+"config.cancel" = "Cancel";
+"home.time_limit_reached" = "Time limit reached for today";
+"home.time_limit_hint" = "Parent can adjust limits in settings.";
+"quest.title" = "Daily Quest";
+"rewards.title" = "Rewards";
+"sfx.success" = "Great work";
+"sfx.retry" = "Try one more time";
+"sfx.unlock" = "Unlocked";

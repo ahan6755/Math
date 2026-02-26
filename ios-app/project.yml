@@ -1,0 +1,45 @@
+name: MathMVP
+options:
+  minimumXcodeGenVersion: 2.38.0
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: 5.10
+    IPHONEOS_DEPLOYMENT_TARGET: 17.0
+    PRODUCT_BUNDLE_IDENTIFIER: com.mathapp.mathmvp
+    DEVELOPMENT_TEAM: ""
+packages: {}
+targets:
+  MathMVP:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: MathMVP
+    resources:
+      - path: MathMVP/Resources
+    settings:
+      base:
+        INFOPLIST_FILE: MathMVP/Resources/Info.plist
+        PRODUCT_NAME: MathMVP
+  MathMVPTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: MathMVPTests
+    dependencies:
+      - target: MathMVP
+    settings:
+      base:
+        INFOPLIST_FILE: MathMVPTests/Info.plist
+schemes:
+  MathMVP:
+    build:
+      targets:
+        MathMVP: all
+        MathMVPTests: [test]
+    test:
+      config: Debug
+      targets:
+        - MathMVPTests

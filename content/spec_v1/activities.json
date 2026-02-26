@@ -1,0 +1,269 @@
+{
+  "activities": [
+    {
+      "id": "ten_frame_fill",
+      "activity_type": "ten_frame",
+      "skill": "counting_10",
+      "difficulty": [1, 2],
+      "generator": {
+        "template": "Fill the ten-frame with {target} counters.",
+        "params": {
+          "target": {
+            "type": "int",
+            "by_difficulty": {
+              "1": [4, 6],
+              "2": [6, 9]
+            }
+          }
+        }
+      },
+      "validator": {
+        "kind": "exact_count",
+        "field": "target"
+      },
+      "hints": [
+        "Start at the top-left square.",
+        "Stop once you place the target number."
+      ],
+      "misconceptions": [
+        "Filling random squares and recounting incorrectly"
+      ]
+    },
+    {
+      "id": "bubble_count",
+      "activity_type": "ten_frame",
+      "skill": "counting_10",
+      "difficulty": [1, 2],
+      "generator": {
+        "template": "Pop exactly {target} bubbles in order.",
+        "params": {
+          "target": {
+            "type": "int",
+            "by_difficulty": {
+              "1": [3, 5],
+              "2": [6, 9]
+            }
+          }
+        }
+      },
+      "validator": {
+        "kind": "exact_count",
+        "field": "target"
+      },
+      "hints": [
+        "Tap one bubble per number count.",
+        "Say each number as you pop."
+      ],
+      "misconceptions": [
+        "Popping too quickly and losing count"
+      ]
+    },
+    {
+      "id": "number_line_jump",
+      "activity_type": "number_line",
+      "skill": "number_line_20",
+      "difficulty": [1, 3],
+      "generator": {
+        "template": "Start at {start} and hop to {target} on the number line.",
+        "params": {
+          "start": {
+            "type": "int",
+            "by_difficulty": {
+              "1": [0, 3],
+              "2": [2, 6],
+              "3": [4, 9]
+            }
+          },
+          "target": {
+            "type": "int",
+            "by_difficulty": {
+              "1": [6, 10],
+              "2": [10, 15],
+              "3": [14, 20]
+            }
+          }
+        }
+      },
+      "validator": {
+        "kind": "landing_value",
+        "field": "target"
+      },
+      "hints": [
+        "Check that the target is to the right of start.",
+        "Count each tick as one hop."
+      ],
+      "misconceptions": [
+        "Counting start as the first hop"
+      ]
+    },
+    {
+      "id": "rocket_line_race",
+      "activity_type": "number_line",
+      "skill": "number_line_20",
+      "difficulty": [2, 3],
+      "generator": {
+        "template": "Move the rocket marker from {start} to {target} with exact steps.",
+        "params": {
+          "start": {
+            "type": "int",
+            "by_difficulty": {
+              "2": [1, 6],
+              "3": [3, 10]
+            }
+          },
+          "target": {
+            "type": "int",
+            "by_difficulty": {
+              "2": [11, 16],
+              "3": [15, 20]
+            }
+          }
+        }
+      },
+      "validator": {
+        "kind": "landing_value",
+        "field": "target"
+      },
+      "hints": [
+        "Use larger hops only when the game asks.",
+        "Double-check final landing number."
+      ],
+      "misconceptions": [
+        "Overshooting target and stopping late"
+      ]
+    },
+    {
+      "id": "base10_build",
+      "activity_type": "base_10_blocks",
+      "skill": "base10_intro",
+      "difficulty": [1, 3],
+      "generator": {
+        "template": "Build {target} using tens and ones blocks.",
+        "params": {
+          "target": {
+            "type": "int",
+            "by_difficulty": {
+              "1": [11, 24],
+              "2": [24, 48],
+              "3": [48, 89]
+            }
+          }
+        }
+      },
+      "validator": {
+        "kind": "base10_exact",
+        "field": "target"
+      },
+      "hints": [
+        "Trade ten ones for one ten if needed.",
+        "Read the number by place value."
+      ],
+      "misconceptions": [
+        "Wrong place value decomposition"
+      ]
+    },
+    {
+      "id": "treasure_blocks",
+      "activity_type": "base_10_blocks",
+      "skill": "base10_intro",
+      "difficulty": [2, 3],
+      "generator": {
+        "template": "Open the treasure chest by building {target} with base-10 blocks.",
+        "params": {
+          "target": {
+            "type": "int",
+            "by_difficulty": {
+              "2": [30, 59],
+              "3": [60, 99]
+            }
+          }
+        }
+      },
+      "validator": {
+        "kind": "base10_exact",
+        "field": "target"
+      },
+      "hints": [
+        "Count tens first before ones.",
+        "Compare your build to the written number."
+      ],
+      "misconceptions": [
+        "Using incorrect number of tens rods"
+      ]
+    },
+    {
+      "id": "array_builder",
+      "activity_type": "arrays",
+      "skill": "array_groups",
+      "difficulty": [1, 3],
+      "generator": {
+        "template": "Create an array with {rows} rows and {columns} columns.",
+        "params": {
+          "rows": {
+            "type": "int",
+            "by_difficulty": {
+              "1": [2, 3],
+              "2": [3, 4],
+              "3": [4, 5]
+            }
+          },
+          "columns": {
+            "type": "int",
+            "by_difficulty": {
+              "1": [2, 4],
+              "2": [3, 5],
+              "3": [4, 6]
+            }
+          }
+        }
+      },
+      "validator": {
+        "kind": "rows_columns_match",
+        "field": "rows_columns"
+      },
+      "hints": [
+        "All rows need the same columns.",
+        "Count by rows, then by columns."
+      ],
+      "misconceptions": [
+        "Uneven rows across the array"
+      ]
+    },
+    {
+      "id": "garden_rows",
+      "activity_type": "arrays",
+      "skill": "array_groups",
+      "difficulty": [2, 3],
+      "generator": {
+        "template": "Plant flowers in {rows} rows with {columns} flowers per row.",
+        "params": {
+          "rows": {
+            "type": "int",
+            "by_difficulty": {
+              "2": [3, 5],
+              "3": [4, 6]
+            }
+          },
+          "columns": {
+            "type": "int",
+            "by_difficulty": {
+              "2": [3, 5],
+              "3": [4, 7]
+            }
+          }
+        }
+      },
+      "validator": {
+        "kind": "rows_columns_match",
+        "field": "rows_columns"
+      },
+      "hints": [
+        "Complete one row before starting the next.",
+        "Each row must match the target columns."
+      ],
+      "misconceptions": [
+        "Adding extra flowers to one row"
+      ]
+    }
+  ]
+}

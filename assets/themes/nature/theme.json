@@ -1,0 +1,10 @@
+{
+  "id": "nature",
+  "display_name": "Nature",
+  "primary_hex": "#2E7D5A",
+  "accent_hex": "#66BB6A",
+  "assets": {
+    "badge": "avatar_badge_nature",
+    "celebration": "progress_glow"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ocean",
+  "display_name": "Ocean",
+  "primary_hex": "#1D4E89",
+  "accent_hex": "#5FA8D3",
+  "assets": {
+    "badge": "avatar_badge_ocean",
+    "celebration": "progress_glow"
+  }
+}

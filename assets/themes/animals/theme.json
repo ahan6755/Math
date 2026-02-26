@@ -1,0 +1,10 @@
+{
+  "id": "animals",
+  "display_name": "Animals",
+  "primary_hex": "#3D6B35",
+  "accent_hex": "#8BC34A",
+  "assets": {
+    "badge": "avatar_badge_animals",
+    "celebration": "celebration_burst"
+  }
+}

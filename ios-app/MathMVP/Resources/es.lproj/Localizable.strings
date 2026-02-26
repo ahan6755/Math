@@ -1,0 +1,16 @@
+"profiles.title" = "Perfiles";
+"profiles.add" = "Agregar perfil";
+"profiles.create" = "Crear perfil";
+"parent.gate.title" = "Se requiere PIN de padres";
+"parent.gate.unlock" = "Desbloquear";
+"parent.gate.cancel" = "Cancelar";
+"config.title" = "Configuración de padres";
+"config.save" = "Guardar";
+"config.cancel" = "Cancelar";
+"home.time_limit_reached" = "Límite de tiempo alcanzado por hoy";
+"home.time_limit_hint" = "Los padres pueden ajustar límites en la configuración.";
+"quest.title" = "Misión diaria";
+"rewards.title" = "Recompensas";
+"sfx.success" = "Buen trabajo";
+"sfx.retry" = "Inténtalo de nuevo";
+"sfx.unlock" = "Desbloqueado";

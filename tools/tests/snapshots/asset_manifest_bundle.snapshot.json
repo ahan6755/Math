@@ -1,0 +1,140 @@
+{
+  "assets": [
+    {
+      "id": "avatar_badge_animals",
+      "metadata": {
+        "height": 64,
+        "width": 64
+      },
+      "path": "assets/raw/sprites/avatar_badge_animals.png",
+      "theme": "animals",
+      "type": "sprite"
+    },
+    {
+      "id": "avatar_badge_nature",
+      "metadata": {
+        "height": 64,
+        "width": 64
+      },
+      "path": "assets/raw/sprites/avatar_badge_nature.png",
+      "theme": "nature",
+      "type": "sprite"
+    },
+    {
+      "id": "avatar_badge_ocean",
+      "metadata": {
+        "height": 64,
+        "width": 64
+      },
+      "path": "assets/raw/sprites/avatar_badge_ocean.png",
+      "theme": "ocean",
+      "type": "sprite"
+    },
+    {
+      "id": "avatar_badge_space",
+      "metadata": {
+        "height": 64,
+        "width": 64
+      },
+      "path": "assets/raw/sprites/avatar_badge_space.png",
+      "theme": "space",
+      "type": "sprite"
+    },
+    {
+      "id": "celebration_burst",
+      "metadata": {
+        "frames": 45,
+        "height": 240,
+        "width": 240
+      },
+      "path": "assets/raw/lottie/celebration_burst.json",
+      "theme": "space",
+      "type": "lottie"
+    },
+    {
+      "id": "progress_glow",
+      "metadata": {
+        "frames": 30,
+        "height": 80,
+        "width": 200
+      },
+      "path": "assets/raw/lottie/progress_glow.json",
+      "theme": "nature",
+      "type": "lottie"
+    },
+    {
+      "id": "sfx_retry",
+      "metadata": {
+        "duration_seconds": 0.2,
+        "sample_rate": 22050
+      },
+      "path": "assets/raw/sfx/sfx_retry.wav",
+      "theme": "global",
+      "type": "sfx"
+    },
+    {
+      "id": "sfx_success",
+      "metadata": {
+        "duration_seconds": 0.2,
+        "sample_rate": 22050
+      },
+      "path": "assets/raw/sfx/sfx_success.wav",
+      "theme": "global",
+      "type": "sfx"
+    },
+    {
+      "id": "sfx_unlock",
+      "metadata": {
+        "duration_seconds": 0.2,
+        "sample_rate": 22050
+      },
+      "path": "assets/raw/sfx/sfx_unlock.wav",
+      "theme": "global",
+      "type": "sfx"
+    }
+  ],
+  "naming_convention": "lower_snake_case",
+  "themes": [
+    {
+      "accent_hex": "#8BC34A",
+      "assets": {
+        "badge": "avatar_badge_animals",
+        "celebration": "celebration_burst"
+      },
+      "display_name": "Animals",
+      "id": "animals",
+      "primary_hex": "#3D6B35"
+    },
+    {
+      "accent_hex": "#66BB6A",
+      "assets": {
+        "badge": "avatar_badge_nature",
+        "celebration": "progress_glow"
+      },
+      "display_name": "Nature",
+      "id": "nature",
+      "primary_hex": "#2E7D5A"
+    },
+    {
+      "accent_hex": "#5FA8D3",
+      "assets": {
+        "badge": "avatar_badge_ocean",
+        "celebration": "progress_glow"
+      },
+      "display_name": "Ocean",
+      "id": "ocean",
+      "primary_hex": "#1D4E89"
+    },
+    {
+      "accent_hex": "#5FA8D3",
+      "assets": {
+        "badge": "avatar_badge_space",
+        "celebration": "celebration_burst"
+      },
+      "display_name": "Space",
+      "id": "space",
+      "primary_hex": "#27496D"
+    }
+  ],
+  "version": "2.0.0"
+}

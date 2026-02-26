@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: ["main", "codex/**"]
+  pull_request:
+
+jobs:
+  content-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate and bundle content
+        run: |
+          python tools/build_content.py --deterministic --spec-dir content/spec_v1 --output ios-app/MathMVP/Resources/Content/content_bundle_v1.0.0.json
+      - name: Run content QA tests + snapshots
+        run: |
+          python tools/tests/run_content_tests.py
+      - name: Verify bundled snapshot parity
+        run: |
+          cmp ios-app/MathMVP/Resources/Content/content_bundle_v1.0.0.json tools/tests/snapshots/content_bundle_v1.snapshot.json
+
+  asset-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate asset manifest and generate iOS constants
+        run: |
+          python tools/ingest_assets.py --repo-root .
+      - name: Verify generated asset outputs against snapshots
+        run: |
+          cmp ios-app/MathMVP/Resources/Generated/AssetCatalog.swift tools/tests/snapshots/asset_catalog.snapshot.swift
+          cmp ios-app/MathMVP/Resources/Generated/asset_manifest_bundle.json tools/tests/snapshots/asset_manifest_bundle.snapshot.json
+
+  backend-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .[dev]
+      - name: Lint
+        run: |
+          ruff check app tests
+      - name: Type check
+        run: |
+          mypy app
+      - name: Run tests
+        run: |
+          pytest -q
+
+  ios-check:
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: ios-app
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        run: xcodegen generate
+      - name: Build
+        run: |
+          xcodebuild \
+            -project MathMVP.xcodeproj \
+            -scheme MathMVP \
+            -destination 'platform=iOS Simulator,name=iPad (10th generation),OS=latest' \
+            CODE_SIGNING_ALLOWED=NO \
+            build

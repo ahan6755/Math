@@ -1,0 +1,10 @@
+{
+  "id": "space",
+  "display_name": "Space",
+  "primary_hex": "#27496D",
+  "accent_hex": "#5FA8D3",
+  "assets": {
+    "badge": "avatar_badge_space",
+    "celebration": "celebration_burst"
+  }
+}
